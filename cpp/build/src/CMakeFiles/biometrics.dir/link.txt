@@ -1,0 +1,2 @@
+C:\msys64\ucrt64\bin\ar.exe qc libbiometrics.a CMakeFiles/biometrics.dir/biometrics.cpp.obj
+C:\msys64\ucrt64\bin\ranlib.exe libbiometrics.a

@@ -1,0 +1,39 @@
+Start testing: Nov 17 15:56 Hora estándar romance
+----------------------------------------------------------
+1/1 Testing: bio_tests
+1/1 Test: bio_tests
+Command: "C:/Users/Rodrigo/Desktop/Entrega/qa_biometria_technical_test/cpp/build/test/bio_tests.exe"
+Directory: C:/Users/Rodrigo/Desktop/Entrega/qa_biometria_technical_test/cpp/build/test
+"bio_tests" start time: Nov 17 15:56 Hora estándar romance
+Output:
+----------------------------------------------------------
+Running main() from C:/M/B/src/googletest-1.15.2/googletest/src/gtest_main.cc
+[==========] Running 3 tests from 3 test suites.
+[----------] Global test environment set-up.
+[----------] 1 test from EnrollTest
+[ RUN      ] EnrollTest.HandlesValidImage
+[       OK ] EnrollTest.HandlesValidImage (0 ms)
+[----------] 1 test from EnrollTest (0 ms total)
+
+[----------] 1 test from ExtractTest
+[ RUN      ] ExtractTest.FeatureLength
+[       OK ] ExtractTest.FeatureLength (0 ms)
+[----------] 1 test from ExtractTest (0 ms total)
+
+[----------] 1 test from CompareTest
+[ RUN      ] CompareTest.SimilarityBounds
+[       OK ] CompareTest.SimilarityBounds (0 ms)
+[----------] 1 test from CompareTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 3 tests from 3 test suites ran. (0 ms total)
+[  PASSED  ] 3 tests.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"bio_tests" end time: Nov 17 15:56 Hora estándar romance
+"bio_tests" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Nov 17 15:56 Hora estándar romance
